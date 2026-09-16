@@ -5,26 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hire your AI Chief of Staff — Infanodes</title>
 <meta name="description" content="A personal AI that runs on your computer, talks to you from your phone, and actually knows who you are. Free 20-minute install guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0b;
-    --bg-elev: #0d1a2e;
-    --bg-card: #10243d;
-    --border: #1e3a5f;
-    --border-strong: #2c5282;
-    --ink: #f4f4f6;
-    --ink-muted: #a0b4cc;
-    --ink-faint: #6a7e94;
-    --accent: #4FC3F7;
-    --accent-bright: #5DADE2;
-    --accent-deep: #1E88E5;
-    --accent-ink: #0a0a0b;
-    --danger: #ff6b6b;
-    --success: #4ade80;
-    --radius: 8px;
-    --radius-lg: 12px;
-    --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
-    --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+    --bg-elev: #101013;
+    --bg-card: #16161a;
+    --border: rgba(255,255,255,0.10);
+    --border-strong: rgba(255,255,255,0.22);
+    --ink: #f7f7f5;
+    --ink-muted: #b8b8bd;
+    --ink-faint: #7d7d84;
+    --accent: #f5a73a;
+    --accent-bright: #ffb94d;
+    --accent-deep: #d98e2b;
+    --accent-ink: #16160f;
+    --danger: #ff8a8a;
+    --success: #3ecf8e;
+    --radius: 10px;
+    --radius-lg: 14px;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+    --font-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --font-mono: "Space Mono", "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -63,7 +67,8 @@
   }
 
   .logo {
-    font-weight: 700;
+    font-family: var(--font-display);
+    font-weight: 800;
     font-size: 18px;
     letter-spacing: -0.02em;
     color: var(--ink);
@@ -96,9 +101,10 @@
   }
 
   .hero h1 {
+    font-family: var(--font-display);
     font-size: 44px;
     line-height: 1.15;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
     font-weight: 800;
     margin-bottom: 20px;
   }
@@ -160,7 +166,8 @@
   .signup-form button {
     background: var(--accent);
     color: var(--accent-ink);
-    border: none;
+    border: 1px solid #000;
+    box-shadow: 3px 3px 0 0 #000;
     border-radius: var(--radius);
     padding: 14px 22px;
     font-size: 15px;
@@ -168,12 +175,12 @@
     font-family: inherit;
     cursor: pointer;
     white-space: nowrap;
-    transition: transform 0.1s ease, opacity 0.15s ease;
+    transition: transform 0.1s ease, opacity 0.15s ease, box-shadow 0.15s ease;
   }
 
-  .signup-form button:hover { transform: translateY(-1px); }
-  .signup-form button:active { transform: translateY(0); }
-  .signup-form button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+  .signup-form button:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 0 #000; }
+  .signup-form button:active { transform: translateY(0); box-shadow: 3px 3px 0 0 #000; }
+  .signup-form button:disabled { opacity: 0.6; cursor: not-allowed; box-shadow: none; transform: none; }
 
   .form-status {
     font-size: 14px;
@@ -192,11 +199,12 @@
   }
 
   section h2 {
+    font-family: var(--font-display);
     font-size: 26px;
     line-height: 1.25;
     font-weight: 700;
     margin-bottom: 20px;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.02em;
   }
 
   section p {
@@ -223,6 +231,7 @@
   }
 
   .card h3 {
+    font-family: var(--font-display);
     font-size: 17px;
     font-weight: 700;
     color: var(--ink);
